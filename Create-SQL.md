@@ -15,6 +15,7 @@ CREATE TABLE recipes (
 	time int
 	);
 CREATE TABLE ingredientsInRecipes (
+	id int PRIMARY KEY,
 	recipeId int, 
 	ingredientId int,
 	FOREIGN KEY(ingredientId) REFERENCES ingredients(id) ON DELETE CASCADE,
